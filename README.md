@@ -19,6 +19,9 @@ It follows an **atomic design structure** and displays mock **sales data for 202
 - 🎛️ **Custom sales threshold filter**  
 - 🌐 Optional demo **API integration** (`/api/sales`)  
 
+<img width="1919" height="882" alt="image" src="https://github.com/user-attachments/assets/50f2d562-7d13-4f0c-bd0d-5e6dc9607146" />
+
+
 ---
 
 ## 📂 Project Structure
